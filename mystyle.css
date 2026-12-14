@@ -227,6 +227,9 @@ div.files a:hover {
 .icon-softwareheritage {
   content: url("images/swh-logo.png");
 }
+.icon-rocq {
+  content: url("images/icon-rocq-orange.png");
+}
 
 .icon-right {
   max-height: 1.5em;
